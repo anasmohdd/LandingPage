@@ -37,7 +37,7 @@ const Hero = () => {
           </p>
 
           <a
-  href="#"
+  href="#what-we-do"
   className="flex items-center gap-2 px-1 py-2 text-white font-bold text-lg transition hover:text-blue-400"
 >
   See what we do
