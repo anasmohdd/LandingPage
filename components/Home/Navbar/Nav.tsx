@@ -26,7 +26,7 @@ const Nav = ({ openNav }: Props) => {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-[10000] h-[12vh] w-full transition-all duration-200 ${
-        navBg ? "bg-[#0f142ed9] shadow-md" : "bg-transparent"
+        navBg ? "bg-[#0d101fd9] shadow-md" : "bg-transparent"
       }`}
     >
       <div className="flex items-center h-full justify-between w-[92%] mx-auto">
