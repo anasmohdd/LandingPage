@@ -1,27 +1,27 @@
 export const Navlinks = [
     {
        id:1,
-       url:"#",
+       url: "#who-we-are",
        label: "Who we are"
     },
     {
        id:2,
-       url:"#",
+       url:"#what-we-do",
        label: "What we do"
     },
     {
        id:3,
-       url:"#",
+       url:"#insights",
        label: "Insights"
     },
     {
        id:4,
-       url:"#",
+       url:"#career",
        label: "Careers"
     },
     {
        id:5,
-       url:"#",
+       url:"#contacts",
        label: "Contact"
     },
 

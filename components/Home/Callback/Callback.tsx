@@ -1,6 +1,6 @@
 export default function RequestCallback() {
   return (
-    <section className="bg-[#181818] border-t border-b border-gray-700 w-full">
+    <section  id="contacts" className="bg-[#181818] border-t border-b border-gray-700 w-full">
       <div className="max-w-3xl mx-auto px-4 py-16 text-center flex flex-col items-center">
         <h2 className="text-white text-3xl md:text-4xl font-bold mb-6 tracking-wide">
           REQUEST A CALL BACK

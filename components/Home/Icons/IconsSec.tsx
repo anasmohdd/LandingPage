@@ -1,10 +1,10 @@
 "use client"
-import { FaBullseye } from "react-icons/fa";         // Consistency
-import { MdBarChart } from "react-icons/md";         // Improvement
-import { FaGlobe } from "react-icons/fa";            // Branching
-import { FaUsers } from "react-icons/fa";            // Expertise
-import { FiShield } from "react-icons/fi";           // Security
-import { GiPlantRoots } from "react-icons/gi";       // Transparency
+import { FaBullseye } from "react-icons/fa";         
+import { MdBarChart } from "react-icons/md";         
+import { FaGlobe } from "react-icons/fa";            
+import { FaUsers } from "react-icons/fa";            
+import { FiShield } from "react-icons/fi";           
+import { GiPlantRoots } from "react-icons/gi";       
 
 const features = [
   { icon: FaBullseye, label: "Consistency" },
@@ -17,7 +17,7 @@ const features = [
 
 export default function WhatMakesUsDifferent() {
   return (
-    <section className="bg-black py-16">
+    <section id="career" className="bg-black py-16">
       <style jsx>{`
         @keyframes pulseScale {
           0%, 100% {

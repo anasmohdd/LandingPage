@@ -4,7 +4,7 @@ import { RiArrowRightSLine } from "react-icons/ri";
 
 const Hero = () => {
   return (
-    <div className="relative min-h-screen flex flex-col justify-center items-center bg-black text-white overflow-hidden pt-[12vh]">
+    <div id="who-we-are" className="relative min-h-screen flex flex-col justify-center items-center bg-black text-white overflow-hidden pt-[12vh]">
       <ParticlesHero />
 
       {/* Content */}
@@ -14,7 +14,7 @@ const Hero = () => {
   <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight">
     TOGETHER WE
   </h1>
-  <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mt-4 text-white md:ml-40 lg:ml-56">
+  <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mt-4 text-white md:ml-40 lg:ml-44">
     REINVENTED
   </h1>
 </div>

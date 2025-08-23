@@ -1,6 +1,6 @@
 export default function StatsSection() {
   return (
-    <section className="text-white py-12 mt-20">
+    <section id="insights" className="text-white py-12 mt-20">
       {/* Headings */}
       <div className="max-w-7xl mx-auto mb-12 px-4 sm:px-6 lg:px-8 text-left">
   <h2 className="text-base sm:text-lg md:text-xl lg:text-2xl xl:text-3xl font-bold mb-4 text-gray-500">
@@ -16,7 +16,7 @@ export default function StatsSection() {
         className="max-w-7xl mx-auto flex flex-col md:flex-row shadow-lg overflow-hidden
                    rounded-tl-[80px] rounded-bl-[80px] rounded-br-[80px]
                    border border-gray-800 bg-cover bg-center"
-        style={{ backgroundImage: "url('/images/bckg.jpg')" }}
+        style={{ backgroundImage: "url('/images/bckg.jpeg')" }}
       >
         {/* Stats Flex Container */}
         <div className="w-full md:w-2/3 flex flex-wrap">

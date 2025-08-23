@@ -65,12 +65,16 @@ const Nav = ({ openNav }: Props) => {
             <IoIosSearch />
           </button>
 
+          {/* Contact Button - hidden on xs */}
+          <Link href="#contacts" className="hidden sm:flex">
           <button className="hidden sm:flex items-center gap-2 px-3 py-2 sm:px-5 sm:py-2 text-xs sm:text-sm font-medium text-white cursor-pointer bg-gray-600 opacity-90 hover:bg-gray-900 transition-all duration-300">
             <IoCallOutline className="text-lg" />
             <span>Contact Us</span>
           </button>
+          </Link>
 
-          {/* Hamburger menu*/}
+
+          {/* Hamburger menu - mobile only */}
           <HiBars3BottomRight
             onClick={openNav}
             className="text-white w-7 h-7 sm:w-8 sm:h-8 cursor-pointer lg:hidden hover:text-cyan-400 transition"
